@@ -2,14 +2,14 @@ export const portfolioData = {
   personal: {
     name: "Muhammad Dimas Rafi",
     shortName: "Dimas",
-    title: "Fullstack Developer (Coding + AI)",
-    subtitle: "Fullstack Developer combining robust engineering foundations with modern AI workflows to build scalable, high-impact web applications.",
+    title: "Software & Fullstack Developer",
+    subtitle: "Fullstack Developer dedicated to building scalable web applications, robust backend systems, and modern digital experiences—enhanced with AI capabilities.",
     location: "Kota Bekasi, Indonesia",
     status: "Available for projects & full-time roles",
-    bio: "Hello there! I'm Muhammad Dimas Rafi, a Fullstack Developer who unites solid coding principles with modern AI-assisted engineering. From designing resilient backend architectures to crafting fast, intuitive frontend experiences, I build reliable digital solutions. By integrating modern AI workflows into real-world software engineering, I streamline iteration, maintain clean code standards, and deliver impactful results.",
+    bio: "Hello there! I'm Muhammad Dimas Rafi, a Fullstack Developer focused on creating reliable, scalable, and user-centric web applications. From designing resilient backend architectures with Laravel and MySQL to crafting fast, intuitive frontend interfaces with React and Tailwind CSS, I take pride in delivering maintainable software. I also leverage modern AI-assisted tools to streamline development, accelerate problem-solving, and ensure high code quality.",
     whatsapp: "6282130869378",
     email: "m.dimas.rafi12@gmail.com",
-    cvUrl: "https://drive.google.com/file/d/1gZgR6Z1CTFtGEqpPe_MnkI9qEv-A8pMh/view?usp=sharing",
+    cvUrl: "https://drive.google.com/file/d/1Pqdz88VvUUJGonHNj5mX_OtMswa4mQ-Z/view?usp=sharing",
     socials: [
       { name: "GitHub", url: "https://github.com/DimassRfyy", icon: "Github" },
       { name: "LinkedIn", url: "https://www.linkedin.com/in/muhammad-dimas-rafi", icon: "Linkedin" },
@@ -19,7 +19,7 @@ export const portfolioData = {
     stats: [
       { label: "Repositories on GitHub", value: "30+" },
       { label: "Production & Internships", value: "5+" },
-      { label: "Core Mindset", value: "Coding + AI" },
+      { label: "Core Expertise", value: "Fullstack" },
       { label: "Client Satisfaction", value: "100%" }
     ]
   },
@@ -46,12 +46,12 @@ export const portfolioData = {
       ]
     },
     {
-      category: "DevOps & AI Tools",
+      category: "DevOps & Tools",
       items: [
-        { name: "AI Coding & LLM Workflows", level: "Advanced", icon: null, highlight: "AI-Assisted Eng, Code Verification" },
         { name: "Git & GitHub", level: "Advanced", icon: "/images/icon/git.svg", highlight: "CI/CD, Workflows" },
         { name: "Docker", level: "Intermediate", icon: "/images/icon/docker.png", highlight: "Containers, Environments" },
         { name: "Postman", level: "Advanced", icon: null, highlight: "API Testing, Mocking" },
+        { name: "AI Tools & Workflows", level: "Advanced", icon: null, highlight: "Productivity, Prompting & Automation" },
         { name: "Figma to Code", level: "Advanced", icon: null, highlight: "Pixel Perfection, Tokens" },
       ]
     }
@@ -186,21 +186,6 @@ export const portfolioData = {
 
   experiences: [
     {
-      role: "Web Specialist",
-      organization: "PT. Salonkita Indonesia",
-      period: "Apr 2025 — Saat ini",
-      location: "Indonesia · Magang",
-      website: "",
-      linkedin: "https://www.linkedin.com/in/muhammad-dimas-rafi-8b221b33a/",
-      description: "Web Specialist pada PT. Salonkita Indonesia, bertanggung jawab dalam pengembangan dan pemeliharaan antarmuka web, memastikan tampilan responsif, modern, dan performa optimal.",
-      responsibilities: [
-        "Mengembangkan dan merancang tata letak antarmuka web yang responsif menggunakan HTML dan Tailwind CSS.",
-        "Memelihara konsistensi desain sistem antarmuka serta meningkatkan pengalaman pengguna (UX) secara menyeluruh.",
-        "Mengoptimalkan performa halaman web untuk aksesibilitas dan kecepatan muat lintas berbagai peramban & perangkat."
-      ],
-      tags: ["HTML", "Tailwind CSS", "Frontend", "UI/UX", "Web Specialist"]
-    },
-    {
       role: "Mobile Developer Intern",
       organization: "Diskominfo Jawa Timur",
       period: "Agt 2025 — Jan 2026",
@@ -217,12 +202,29 @@ export const portfolioData = {
       tags: ["Mobile Development", "Majadigi", "Public Services", "REST APIs", "Team Collaboration"]
     },
     {
-      role: "Laravel Developer Intern",
+      role: "Fullstack Web Specialist",
+      organization: "PT. Salonkita Indonesia",
+      period: "Apr 2025 — Okt 2025",
+      location: "Sleman, D.I. Yogyakarta, Indonesia · Magang",
+      website: "https://salonkita.net",
+      linkedin: "https://www.linkedin.com/company/salonkita",
+      description: "Berperan sebagai Fullstack Web Specialist Intern di PT SalonKita Indonesia, dengan fokus pada pengembangan dan pemeliharaan aplikasi web, implementasi fitur frontend dan backend, serta pengelolaan basis data untuk mendukung kebutuhan operasional dan digitalisasi bisnis perusahaan.",
+      responsibilities: [
+        "Mengembangkan dan mengelola platform Salonkita LMS (Learning Management System) interaktif untuk program pelatihan kecantikan profesional daring.",
+        "Mengimplementasikan integrasi modul pembelajaran, navigasi kelas & mentor, serta sistem penerbitan sertifikat digital pada platform LMS.",
+        "Membangun antarmuka web yang responsif, modern, dan performa tinggi menggunakan Tailwind CSS, HTML5, dan JavaScript.",
+        "Mengelola struktur basis data dan alur data operasional untuk mendukung kelancaran layanan digital perusahaan.",
+        "Mengoptimalkan performa halaman, efisiensi render antarmuka, dan aksesibilitas lintas peramban pada platform produksi live (salonkita.net)."
+      ],
+      tags: ["Fullstack Web Specialist", "Salonkita LMS", "Laravel", "Tailwind CSS", "Database Management", "UI/UX"]
+    },
+    {
+      role: "Fullstack Software Developer Intern",
       organization: "PT. Winnicode Garuda Indonesia",
       period: "Jan 2025 — Jun 2025",
       location: "Bandung, Jawa Barat, ID · Jarak Jauh",
       website: "https://winnicode.com",
-      linkedin: "https://www.linkedin.com/in/muhammad-dimas-rafi",
+      linkedin: "https://www.linkedin.com/company/winnicodegarudateknologi",
       description: "Fullstack Developer pada proyek portal berita berbasis Laravel, terlibat dalam pengembangan aplikasi dari perancangan hingga pengujian.",
       responsibilities: [
         "Membangun arsitektur backend, manajemen database MySQL, dan endpoint API portal berita menggunakan Laravel.",
@@ -235,7 +237,7 @@ export const portfolioData = {
     {
       role: "Fullstack Program Participant",
       organization: "Rakamin Academy",
-      period: "2023",
+      period: "2025",
       location: "Jakarta (Remote), ID",
       website: "https://rakamin.com",
       linkedin: "https://www.linkedin.com/company/rakamin-academy/",

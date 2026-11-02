@@ -2,19 +2,18 @@ import React from 'react';
 
 export default function MarqueeStrip() {
   const items = [
-    "CODING + AI WORKFLOWS",
-    "FULLSTACK DEV",
+    "FULLSTACK DEVELOPMENT",
+    "SOFTWARE ENGINEERING",
     "REACT 19",
-    "TYPESCRIPT",
     "LARAVEL 11",
-    "TAILWIND CSS",
-    "NEXT.JS",
+    "TYPESCRIPT",
     "REST APIS",
-    "DOCKER",
+    "TAILWIND CSS",
     "MYSQL & POSTGRESQL",
+    "DOCKER",
     "CLEAN ARCHITECTURE",
     "FIGMA TO CODE",
-    "AI-ASSISTED DEVELOPMENT",
+    "AI-ASSISTED WORKFLOWS",
     "CONTINUOUS INTEGRATION",
   ];
 

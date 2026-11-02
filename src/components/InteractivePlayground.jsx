@@ -4,8 +4,8 @@ import confetti from 'canvas-confetti';
 export default function InteractivePlayground() {
   const [stickers, setStickers] = useState([
     { id: 1, text: "Clean Architecture ⚡", color: "bg-block-lime", rotate: "-rotate-2", votes: 42 },
-    { id: 2, text: "Coding + AI Synergy ⚡🤖", color: "bg-block-lilac", rotate: "rotate-2", votes: 45 },
-    { id: 3, text: "Responsible Vibe Coding 🤖", color: "bg-block-mint", rotate: "-rotate-1", votes: 64 },
+    { id: 2, text: "End-to-End Fullstack 💻", color: "bg-block-lilac", rotate: "rotate-2", votes: 45 },
+    { id: 3, text: "AI-Augmented Dev 🤖", color: "bg-block-mint", rotate: "-rotate-1", votes: 64 },
     { id: 4, text: "Pixel Perfect Figma 🎨", color: "bg-block-cream", rotate: "rotate-1", votes: 29 },
     { id: 5, text: "Ship Early, Ship Often 🚀", color: "bg-block-coral", rotate: "-rotate-2", votes: 47 },
   ]);

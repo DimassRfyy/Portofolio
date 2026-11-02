@@ -53,7 +53,7 @@ export default function Hero() {
 
             {/* Subhead / Lead copy */}
             <p className="subhead-editorial text-neutral-700 max-w-xl mb-6 sm:mb-8 leading-relaxed">
-              Hi, I'm <strong className="font-semibold text-black">{personal.name}</strong>. A Fullstack Developer combining solid <span className="bg-block-mint/70 px-1.5 py-0.5 rounded font-mono text-xs sm:text-sm font-medium">Coding Foundations</span> with modern <span className="bg-block-pink/70 px-1.5 py-0.5 rounded font-mono text-xs sm:text-sm font-medium">AI Workflows</span> to build scalable, high-impact digital solutions.
+              Hi, I'm <strong className="font-semibold text-black">{personal.name}</strong>. A <span className="bg-block-mint/70 px-1.5 py-0.5 rounded font-mono text-xs sm:text-sm font-medium">Fullstack Developer</span> building robust, scalable web applications and interactive digital experiences, enhanced with modern <span className="bg-block-pink/70 px-1.5 py-0.5 rounded font-mono text-xs sm:text-sm font-medium">AI Capabilities</span>.
             </p>
 
             {/* Action Buttons - compact inline wrap */}
@@ -171,7 +171,7 @@ export default function Hero() {
               <div className="relative bg-white rounded-2xl p-3 sm:p-3.5 border border-black shadow-lg overflow-hidden">
                 <div className="relative rounded-xl overflow-hidden bg-surface-soft aspect-[4/5] flex items-end justify-center group">
                   <img
-                    src="/images/pasfoto.png"
+                    src="/images/Pasfoto 3x4.png"
                     alt={personal.name}
                     className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                   />
@@ -194,8 +194,8 @@ export default function Hero() {
                 {/* Micro Sticky Note / Spec Tag */}
                 <div className="mt-2.5 pt-2 border-t border-hairline flex items-center justify-between text-[11px] font-mono text-neutral-600">
                   <span className="flex items-center gap-1">
-                    <Sparkles size={12} className="text-black" />
-                    <span>Coding + AI</span>
+                    <Code2 size={12} className="text-black" />
+                    <span>Fullstack Dev</span>
                   </span>
                   <span className="flex items-center gap-1">
                     <Terminal size={12} className="text-black" />

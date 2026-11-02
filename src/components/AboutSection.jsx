@@ -13,8 +13,8 @@ export default function AboutSection() {
     },
     {
       icon: <Sparkles className="w-5 h-5 text-black" />,
-      title: "Coding + AI Synergy",
-      description: "Leveraging modern AI tooling alongside deep engineering fundamentals to accelerate development, improve code quality, and solve complex problems."
+      title: "AI-Augmented Productivity",
+      description: "Leveraging modern AI tooling alongside solid engineering fundamentals to speed up iteration, streamline debugging, and solve problems efficiently."
     },
     {
       icon: <Layers className="w-5 h-5 text-black" />,

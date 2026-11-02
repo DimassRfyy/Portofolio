@@ -12,11 +12,11 @@ export default function ExperienceSection() {
     if (role.includes('mobile')) {
       return <Smartphone className="w-5 h-5 text-block-lime" />;
     }
-    if (role.includes('laravel')) {
-      return <Code2 className="w-5 h-5 text-block-coral" />;
-    }
-    if (role.includes('web specialist') || role.includes('web')) {
+    if (role.includes('web specialist')) {
       return <Globe className="w-5 h-5 text-block-mint" />;
+    }
+    if (role.includes('laravel') || role.includes('software') || role.includes('developer')) {
+      return <Code2 className="w-5 h-5 text-block-coral" />;
     }
     if (role.includes('bootcamp') || role.includes('participant')) {
       return <Award className="w-5 h-5 text-block-lilac" />;

@@ -97,7 +97,7 @@ export default function SkillsSection() {
             </span>
             <span className="flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-black inline-block"></span>
-              <span>Coding + AI-Powered Agility</span>
+              <span>AI-Assisted Efficiency & Clean Code</span>
             </span>
           </div>
 
