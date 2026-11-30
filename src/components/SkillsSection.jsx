@@ -4,6 +4,7 @@ import { portfolioData } from '../data/portfolioData';
 
 export default function SkillsSection() {
   const [activeCategory, setActiveCategory] = useState('All');
+  const [failedIcons, setFailedIcons] = useState({});
   const categories = ['All', ...portfolioData.skills.map(s => s.category)];
 
   const allSkills = portfolioData.skills.flatMap(cat => 
@@ -57,13 +58,13 @@ export default function SkillsSection() {
               >
                 <div className="flex items-center sm:items-start justify-between sm:mb-3 shrink-0">
                   <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-surface-soft border border-hairline flex items-center justify-center p-1.5 sm:p-2 group-hover:scale-105 transition-transform overflow-hidden shrink-0">
-                    {skill.icon ? (
+                    {skill.icon && !failedIcons[skill.name] ? (
                       <img
                         src={skill.icon}
                         alt={skill.name}
                         className="w-full h-full object-contain"
-                        onError={(e) => {
-                          e.target.style.display = 'none';
+                        onError={() => {
+                          setFailedIcons(prev => ({ ...prev, [skill.name]: true }));
                         }}
                       />
                     ) : (

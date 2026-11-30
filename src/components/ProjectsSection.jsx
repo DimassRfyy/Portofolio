@@ -10,7 +10,7 @@ export default function ProjectsSection() {
 
   const { projects } = portfolioData;
 
-  const filters = ['All', 'Fullstack', 'Frontend'];
+  const filters = ['All', 'Fullstack', 'Frontend', 'Mobile'];
 
   const filteredProjects = filter === 'All'
     ? projects

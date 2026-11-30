@@ -53,7 +53,7 @@ export default function Hero() {
 
             {/* Subhead / Lead copy */}
             <p className="subhead-editorial text-neutral-700 max-w-xl mb-6 sm:mb-8 leading-relaxed">
-              Hi, I'm <strong className="font-semibold text-black">{personal.name}</strong>. A <span className="bg-block-mint/70 px-1.5 py-0.5 rounded font-mono text-xs sm:text-sm font-medium">Fullstack Developer</span> building robust, scalable web applications and interactive digital experiences, enhanced with modern <span className="bg-block-pink/70 px-1.5 py-0.5 rounded font-mono text-xs sm:text-sm font-medium">AI Capabilities</span>.
+              Hi, I'm <strong className="font-semibold text-black">{personal.name}</strong>. A <span className="bg-block-mint/70 px-1.5 py-0.5 rounded font-mono text-xs sm:text-sm font-medium">Fullstack & Mobile Developer</span> building robust, scalable web applications, mobile solutions, and interactive digital experiences, enhanced with modern <span className="bg-block-pink/70 px-1.5 py-0.5 rounded font-mono text-xs sm:text-sm font-medium">AI Capabilities</span>.
             </p>
 
             {/* Action Buttons - compact inline wrap */}
@@ -171,7 +171,7 @@ export default function Hero() {
               <div className="relative bg-white rounded-2xl p-3 sm:p-3.5 border border-black shadow-lg overflow-hidden">
                 <div className="relative rounded-xl overflow-hidden bg-surface-soft aspect-[4/5] flex items-end justify-center group">
                   <img
-                    src="/images/Pasfoto 3x4.png"
+                    src="/images/Pasfoto ijazah new.png"
                     alt={personal.name}
                     className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                   />

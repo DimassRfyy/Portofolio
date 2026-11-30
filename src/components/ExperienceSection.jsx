@@ -9,6 +9,9 @@ export default function ExperienceSection() {
 
   const getExpIcon = (exp, idx) => {
     const role = (exp.role || '').toLowerCase();
+    if (role.includes('freelance')) {
+      return <Briefcase className="w-5 h-5 text-block-lilac" />;
+    }
     if (role.includes('mobile')) {
       return <Smartphone className="w-5 h-5 text-block-lime" />;
     }
@@ -19,7 +22,7 @@ export default function ExperienceSection() {
       return <Code2 className="w-5 h-5 text-block-coral" />;
     }
     if (role.includes('bootcamp') || role.includes('participant')) {
-      return <Award className="w-5 h-5 text-block-lilac" />;
+      return <Award className="w-5 h-5 text-accent-magenta" />;
     }
     return <Briefcase className="w-5 h-5 text-block-lime" />;
   };

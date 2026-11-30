@@ -19,7 +19,7 @@ export default function AboutSection() {
     {
       icon: <Layers className="w-5 h-5 text-black" />,
       title: "Real-World Experience",
-      description: "Proven track record delivering solutions across public sector digital services (Diskominfo Jatim), web platforms, and production news portals."
+      description: "Proven track record delivering solutions across public sector mobile applications (Diskominfo Jatim Majadigi), enterprise LMS & POS web systems (PT SalonKita Indonesia), and news portal CMS (PT Winnicode)."
     }
   ];
 
