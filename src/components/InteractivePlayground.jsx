@@ -43,13 +43,17 @@ export default function InteractivePlayground() {
             </p>
           </div>
 
-          {/* Sticky Notes Collage */}
-          <div className="flex flex-wrap justify-center items-center gap-2.5 sm:gap-4">
-            {stickers.map((s) => (
+          {/* Sticky Notes Collage - Grid 2 on mobile, flex on desktop */}
+          <div className="grid grid-cols-2 gap-2.5 sm:flex sm:flex-wrap sm:justify-center sm:gap-4">
+            {stickers.map((s, idx) => (
               <div
                 key={s.id}
                 onClick={() => handleVote(s.id)}
-                className={`${s.color} ${s.rotate} text-black p-3.5 sm:p-4 rounded-xl sm:rounded-2xl border border-black/10 shadow-sm hover:shadow-md hover:scale-105 transition-all cursor-pointer select-none max-w-[200px] sm:max-w-xs group active:scale-95`}
+                className={`${s.color} ${s.rotate} text-black p-3 sm:p-4 rounded-xl sm:rounded-2xl border border-black/10 shadow-sm hover:shadow-md hover:scale-105 transition-all cursor-pointer select-none w-full sm:w-auto sm:max-w-xs group active:scale-95 flex flex-col justify-between ${
+                  idx === stickers.length - 1 && stickers.length % 2 === 1
+                    ? 'col-span-2 sm:col-span-1 max-w-[240px] mx-auto sm:max-w-xs sm:mx-0'
+                    : ''
+                }`}
               >
                 <div className="flex items-center justify-between gap-3 mb-2">
                   <span className="w-2 h-2 rounded-full bg-black/20 group-hover:bg-black/50 transition-colors"></span>

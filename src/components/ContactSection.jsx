@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Send, Check, Copy, MessageSquare, Mail } from 'lucide-react';
+import { Send, Check, Copy, MessageSquare, Mail, MapPin, Zap } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { portfolioData } from '../data/portfolioData';
 
@@ -123,10 +123,20 @@ Pesan: ${formData.message}`;
                 </div>
               </div>
 
-              {/* Status info */}
-              <div className="pt-4 border-t border-black/10 text-[11px] font-mono text-neutral-700">
-                <p>📍 Based in Kota Bekasi, West Java (GMT+7 / WIB)</p>
-                <p className="mt-0.5">⚡ Typical response: within 2–6 hours</p>
+              {/* Status info - Clean structured card on mobile & desktop */}
+              <div className="pt-4 border-t border-black/10 space-y-2">
+                <div className="flex items-center gap-2.5 p-2.5 sm:p-3 rounded-xl bg-white/70 border border-black/10 text-xs font-mono text-neutral-800 shadow-xs">
+                  <MapPin size={15} className="text-black shrink-0" />
+                  <span className="leading-snug">
+                    Based in <strong className="font-semibold text-black">Kota Bekasi, West Java</strong> <span className="text-neutral-500 text-[10px] sm:text-[11px] block sm:inline">(GMT+7 / WIB)</span>
+                  </span>
+                </div>
+                <div className="flex items-center gap-2.5 p-2.5 sm:p-3 rounded-xl bg-white/70 border border-black/10 text-xs font-mono text-neutral-800 shadow-xs">
+                  <Zap size={15} className="text-amber-500 fill-amber-500 shrink-0" />
+                  <span className="leading-snug">
+                    Typical response: <strong className="font-semibold text-black">within 2–6 hours</strong>
+                  </span>
+                </div>
               </div>
             </div>
 

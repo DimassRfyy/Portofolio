@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Smartphone, Code2, Globe, Award, Calendar, ArrowRight, Briefcase } from 'lucide-react';
+import { Smartphone, Code2, Globe, Award, Calendar, ArrowRight, Briefcase, MapPin } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import ExperienceModal from './ExperienceModal';
 
@@ -61,39 +61,34 @@ export default function ExperienceSection() {
                     {getExpIcon(exp, idx)}
                   </div>
                   
-                  <div className="flex-1">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <h3 className="text-base sm:text-lg font-bold text-white tracking-tight group-hover:text-block-lime transition-colors">
+                  <div className="flex-1 min-w-0">
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-2">
+                      <h3 className="text-sm sm:text-lg font-bold text-white tracking-tight group-hover:text-block-lime transition-colors leading-snug">
                         {exp.role}
                       </h3>
-                      {/* Period Badge on mobile (compact inline) */}
-                      <span className="caption-mono text-neutral-300 text-[10px] sm:hidden bg-white/10 px-2 py-0.5 rounded-full">
+                      {/* Period Badge on mobile (clean pill) */}
+                      <span className="caption-mono text-neutral-300 text-[10px] sm:hidden bg-white/10 px-2 py-0.5 rounded-full self-start">
                         {exp.period}
                       </span>
                     </div>
 
-                    <p className="text-xs sm:text-base text-block-lime/90 font-medium mt-0.5">
+                    <p className="text-xs sm:text-base text-block-lime/90 font-medium mt-1">
                       {exp.organization}
                     </p>
 
-                    {/* Desktop Description only (hidden on mobile to keep section clean) */}
+                    {/* Location with map pin */}
+                    <div className="flex items-center gap-1.5 text-neutral-300 text-[11px] font-mono mt-1 sm:mt-1.5">
+                      <MapPin size={11} className="shrink-0 text-neutral-400" />
+                      <span className="truncate">{exp.location}</span>
+                    </div>
+
+                    {/* Desktop Description only */}
                     <p className="hidden sm:block text-neutral-300 text-xs sm:text-sm leading-relaxed mt-2 max-w-2xl font-light">
                       {exp.description}
                     </p>
 
-                    {/* Mobile Detail Button Trigger */}
-                    <div className="sm:hidden mt-2.5 pt-2 border-t border-white/10 flex items-center justify-between">
-                      <span className="text-[11px] font-mono text-block-lime font-medium flex items-center gap-1 group-hover:underline">
-                        <span>Lihat Detail</span>
-                        <ArrowRight size={12} />
-                      </span>
-                      <span className="text-[10px] font-mono text-neutral-400">
-                        {exp.location}
-                      </span>
-                    </div>
-
                     {/* Tags */}
-                    <div className="hidden sm:flex flex-wrap gap-1.5 mt-3">
+                    <div className="flex flex-wrap gap-1.5 mt-2.5 sm:mt-3">
                       {exp.tags.map((tag, tIdx) => (
                         <span
                           key={tIdx}
@@ -102,6 +97,17 @@ export default function ExperienceSection() {
                           {tag}
                         </span>
                       ))}
+                    </div>
+
+                    {/* Mobile Detail Button Trigger */}
+                    <div className="sm:hidden mt-3 pt-2.5 border-t border-white/10 flex items-center justify-between">
+                      <span className="text-[10px] font-mono text-neutral-400">
+                        Ketuk untuk rincian
+                      </span>
+                      <span className="text-[11px] font-mono text-block-lime font-medium flex items-center gap-1 group-hover:underline">
+                        <span>Lihat Detail</span>
+                        <ArrowRight size={12} className="group-hover:translate-x-0.5 transition-transform" />
+                      </span>
                     </div>
                   </div>
                 </div>
