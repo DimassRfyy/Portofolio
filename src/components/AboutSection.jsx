@@ -8,18 +8,18 @@ export default function AboutSection() {
   const pillars = [
     {
       icon: <Server className="w-5 h-5 text-black" />,
-      title: "Fullstack Architecture",
-      description: "Designing structured databases, secure APIs, and reliable backend services paired with fast, responsive frontend interfaces."
-    },
-    {
-      icon: <Sparkles className="w-5 h-5 text-black" />,
-      title: "AI-Augmented Productivity",
-      description: "Leveraging modern AI tooling alongside solid engineering fundamentals to speed up iteration, streamline debugging, and solve problems efficiently."
+      title: "End-to-End Software Development",
+      description: "Executing the complete software lifecycle—from database modeling and RESTful APIs (Laravel, PHP, Python, MySQL) to modern web (React, Next.js) and mobile apps (Flutter)."
     },
     {
       icon: <Layers className="w-5 h-5 text-black" />,
-      title: "Real-World Experience",
-      description: "Proven track record delivering solutions across public sector mobile applications (Diskominfo Jatim Majadigi), enterprise LMS & POS web systems (PT SalonKita Indonesia), and news portal CMS (PT Winnicode)."
+      title: "IT Solutions & Production Delivery",
+      description: "Proven track record building real-world IT systems across public services (Diskominfo Jatim Majadigi), enterprise LMS & POS platforms (PT SalonKita), and news portals (PT Winnicode)."
+    },
+    {
+      icon: <Sparkles className="w-5 h-5 text-black" />,
+      title: "Clean Architecture & Modern Tooling",
+      description: "Committed to clean code, Role-Based Access Control (RBAC), unit testing, Git CI/CD workflows, and AI-assisted development for reliable, high-quality systems."
     }
   ];
 
@@ -39,7 +39,7 @@ export default function AboutSection() {
               // 01. ABOUT ME
             </span>
             <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-ink tracking-tight mb-4 sm:mb-4">
-              Background & Engineering Focus
+              Software Developer & IT Development Focus
             </h2>
             <p className="text-xs sm:text-sm text-neutral-800 leading-relaxed font-normal">
               {personal.bio}
@@ -71,7 +71,7 @@ export default function AboutSection() {
             <div className="flex items-center gap-2.5">
               <span className="w-2.5 h-2.5 rounded-full bg-semantic-success animate-pulse shrink-0"></span>
               <p className="text-xs sm:text-sm font-medium text-black">
-                Currently open for freelance projects, internships, and fullstack junior/mid developer positions.
+                Open for Software Developer, IT Development, Fullstack, and Mobile Engineering roles or project collaborations.
               </p>
             </div>
             <a

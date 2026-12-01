@@ -2,11 +2,11 @@ export const portfolioData = {
   personal: {
     name: "Muhammad Dimas Rafi",
     shortName: "Dimas",
-    title: "Software, Fullstack & Mobile Developer",
-    subtitle: "Fullstack & Mobile Developer dedicated to building scalable web applications, robust backend systems, and modern digital experiences—enhanced with Flutter and AI capabilities.",
+    title: "Software Developer · IT Development",
+    subtitle: "Software Developer specializing in end-to-end IT development—architecting scalable web applications, cross-platform mobile apps, and reliable backend systems.",
     location: "Kota Bekasi, Indonesia",
     status: "Available for projects & full-time roles",
-    bio: "Hello there! I'm Muhammad Dimas Rafi, a Software & Fullstack Developer focused on creating reliable, scalable, and user-centric applications. From designing resilient backend architectures with Laravel and MySQL to crafting responsive web interfaces with React and Tailwind CSS, as well as cross-platform mobile apps with Flutter, I take pride in delivering maintainable, high-impact software. I also leverage modern AI-assisted tools to streamline development, accelerate problem-solving, and ensure clean code standards.",
+    bio: "Hello! I'm Muhammad Dimas Rafi, a Software Developer focused on end-to-end IT development—building reliable, scalable, and user-centric software systems. From architecting structured backend services with Laravel, PHP, Python, and MySQL to crafting modern web interfaces with React, Next.js, and Tailwind CSS, as well as cross-platform mobile apps with Flutter & Dart, I take pride in delivering maintainable technology solutions tailored to real-world business and public sector needs.",
     whatsapp: "6282130869378",
     email: "m.dimas.rafi12@gmail.com",
     cvUrl: "https://drive.google.com/file/d/1Pqdz88VvUUJGonHNj5mX_OtMswa4mQ-Z/view?usp=sharing",
@@ -19,8 +19,8 @@ export const portfolioData = {
     stats: [
       { label: "Repositories on GitHub", value: "30+" },
       { label: "Production & Internships", value: "5+" },
-      { label: "Core Tech Expertise", value: "Fullstack & Mobile" },
-      { label: "Evaluation Grade", value: "100/100 (A)" }
+      { label: "Core Discipline", value: "Fullstack Developer" },
+      { label: "Evaluation Grade", value: "100 (A)" }
     ]
   },
 

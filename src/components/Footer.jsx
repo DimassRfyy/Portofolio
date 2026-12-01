@@ -58,7 +58,7 @@ export default function Footer() {
                 </span>
               </div>
               <p className="text-sm text-neutral-600 max-w-sm leading-relaxed mb-6">
-                Fullstack Developer building reliable web applications and scalable systems, enhanced with modern AI workflows.
+                Software Developer focused on end-to-end IT development, scalable web & mobile systems, and modern engineering workflows.
               </p>
             </div>
 

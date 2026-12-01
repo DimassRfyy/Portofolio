@@ -41,19 +41,19 @@ export default function Hero() {
               <span className="w-2 h-2 rounded-full bg-semantic-success animate-ping"></span>
               <span className="w-2 h-2 rounded-full bg-semantic-success -ml-4"></span>
               <span className="caption-mono text-ink text-[10px] sm:text-[11px] font-semibold tracking-wider">
-                PORTFOLIO // FULLSTACK DEVELOPER
+                PORTFOLIO // SOFTWARE DEVELOPER
               </span>
             </div>
 
             {/* Display Headline - balanced scale */}
             <h1 className="display-xl text-ink font-light tracking-tight mb-4 sm:mb-5">
-              Building scalable <span className="font-semibold underline decoration-block-lime decoration-2 sm:decoration-4 underline-offset-4 sm:underline-offset-8">systems</span> & <br className="hidden sm:inline" />
-              modern web <span className="font-semibold italic font-serif">experiences.</span>
+              Building scalable <span className="font-semibold underline decoration-block-lime decoration-2 sm:decoration-4 underline-offset-4 sm:underline-offset-8">software</span> & <br className="hidden sm:inline" />
+              modern IT <span className="font-semibold italic font-serif">solutions.</span>
             </h1>
 
             {/* Subhead / Lead copy */}
             <p className="subhead-editorial text-neutral-700 max-w-xl mb-6 sm:mb-8 leading-relaxed">
-              Hi, I'm <strong className="font-semibold text-black">{personal.name}</strong>. A <span className="bg-block-mint/70 px-1.5 py-0.5 rounded font-mono text-xs sm:text-sm font-medium">Fullstack & Mobile Developer</span> building robust, scalable web applications, mobile solutions, and interactive digital experiences, enhanced with modern <span className="bg-block-pink/70 px-1.5 py-0.5 rounded font-mono text-xs sm:text-sm font-medium">AI Capabilities</span>.
+              Hi, I'm <strong className="font-semibold text-black">{personal.name}</strong>. A <span className="bg-block-mint/70 px-1.5 py-0.5 rounded font-mono text-xs sm:text-sm font-medium">Software Developer</span> specializing in <span className="bg-block-pink/70 px-1.5 py-0.5 rounded font-mono text-xs sm:text-sm font-medium">IT Development</span> — building reliable web platforms, cross-platform mobile apps, and scalable backend systems.
             </p>
 
             {/* Action Buttons - compact inline wrap */}
@@ -183,7 +183,7 @@ export default function Hero() {
                   <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-white z-10">
                     <div>
                       <p className="font-semibold text-xs leading-tight">{personal.shortName}</p>
-                      <p className="text-[10px] font-mono text-block-lime uppercase">Fullstack Dev</p>
+                      <p className="text-[10px] font-mono text-block-lime uppercase">Software Dev</p>
                     </div>
                     <span className="px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-md text-[10px] font-mono border border-white/30">
                       ID
@@ -195,7 +195,7 @@ export default function Hero() {
                 <div className="mt-2.5 pt-2 border-t border-hairline flex items-center justify-between text-[11px] font-mono text-neutral-600">
                   <span className="flex items-center gap-1">
                     <Code2 size={12} className="text-black" />
-                    <span>Fullstack Dev</span>
+                    <span>IT Development</span>
                   </span>
                   <span className="flex items-center gap-1">
                     <Terminal size={12} className="text-black" />

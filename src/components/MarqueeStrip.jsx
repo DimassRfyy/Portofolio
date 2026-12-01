@@ -2,19 +2,18 @@ import React from 'react';
 
 export default function MarqueeStrip() {
   const items = [
-    "FULLSTACK DEVELOPMENT",
-    "SOFTWARE ENGINEERING",
-    "REACT 19",
-    "LARAVEL 11",
-    "TYPESCRIPT",
+    "SOFTWARE DEVELOPMENT",
+    "IT DEVELOPMENT",
+    "FULLSTACK WEB & MOBILE",
+    "NEXT.JS & REACT",
+    "LARAVEL & PHP",
+    "FLUTTER & DART",
+    "PYTHON",
     "REST APIS",
-    "TAILWIND CSS",
-    "MYSQL & POSTGRESQL",
-    "DOCKER",
+    "MYSQL & MARIADB",
     "CLEAN ARCHITECTURE",
-    "FIGMA TO CODE",
+    "UNIT TESTING & CI/CD",
     "AI-ASSISTED WORKFLOWS",
-    "CONTINUOUS INTEGRATION",
   ];
 
   // Repeat for continuous loop
