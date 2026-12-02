@@ -9,7 +9,7 @@ export const portfolioData = {
     bio: "Hello! I'm Muhammad Dimas Rafi, a Software Developer focused on end-to-end IT development—building reliable, scalable, and user-centric software systems. From architecting structured backend services with Laravel, PHP, Python, and MySQL to crafting modern web interfaces with React, Next.js, and Tailwind CSS, as well as cross-platform mobile apps with Flutter & Dart, I take pride in delivering maintainable technology solutions tailored to real-world business and public sector needs.",
     whatsapp: "6282130869378",
     email: "m.dimas.rafi12@gmail.com",
-    cvUrl: "https://drive.google.com/file/d/1Pqdz88VvUUJGonHNj5mX_OtMswa4mQ-Z/view?usp=sharing",
+    cvUrl: "https://drive.google.com/file/d/1h6or7MagornJ_I26WZTBkrkY--Ev1vnT/view?usp=drive_link",
     socials: [
       { name: "GitHub", url: "https://github.com/DimassRfyy", icon: "Github" },
       { name: "LinkedIn", url: "https://www.linkedin.com/in/muhammad-dimas-rafi", icon: "Linkedin" },

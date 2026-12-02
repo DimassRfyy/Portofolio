@@ -73,7 +73,7 @@ export default function Hero() {
                 className="btn-pill-secondary flex items-center justify-center gap-1.5"
               >
                 <Download size={15} />
-                <span>Download CV</span>
+                <span>View CV</span>
               </a>
 
               <button

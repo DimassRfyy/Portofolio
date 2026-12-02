@@ -172,7 +172,7 @@ export default function Navbar() {
                 className="btn-pill-secondary w-full justify-center py-2.5 text-xs font-semibold"
               >
                 <Download size={14} />
-                <span>Download CV</span>
+                <span>View CV</span>
               </a>
               <a
                 href="#contact"
